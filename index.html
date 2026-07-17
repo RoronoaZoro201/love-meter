@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Love AI ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background-hearts"></div>
+<div class="hearts">
+
+<span>💖</span>
+<span>💕</span>
+<span>❤️</span>
+<span>💗</span>
+<span>💘</span>
+<span>💞</span>
+<span>💓</span>
+<span>💝</span>
+
+</div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>💖 Love Calculator</h1>
+
+        <p class="subtitle">
+            Discover your magical love compatibility
+        </p>
+
+        <input
+        type="text"
+        id="name1"
+        placeholder="Your Name">
+
+        <input
+        type="text"
+        id="name2"
+        placeholder="Partner's Name">
+
+        <button id="calculateBtn">
+            ❤️ Calculate Love ❤️
+        </button>
+<div id="loadingContainer" class="hidden">
+
+    <div class="progressBar">
+        <div id="progress"></div>
+    </div>
+
+    <p id="loadingText">
+        Reading Destiny...
+    </p>
+
+</div>
+
+<div id="resultContainer" class="hidden">
+    <h3 id="resultNames"></h3>
+
+    <h2 id="loveResult">0%</h2>
+
+    <p id="resultMessage"></p>
+    <button id="againBtn">
+
+❤️ Try Again
+
+</button>
+
+</div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</body>
+
+</html>
