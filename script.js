@@ -178,8 +178,13 @@ resultMessage.innerHTML=
 
     ["harivardhan","sumithraa"],
 
-    ["hari vardhan","sumithraa"]
-
+    ["hari vardhan","sumithraa"],
+    ["ridhi","sumithraa"],
+    ["ridhi","sumithra"],
+    ["shaik","janhavi"],
+    ["ram","sita"],
+    ["rama","sita"],
+    ["romeo","juliet"]
 ];
 
 for (let pair of secretCouples){
@@ -226,16 +231,6 @@ for (let pair of secretCouples){
     hash = Math.abs(hash);
 
     return hash % 101;
-}
-
-document.getElementById("againBtn").onclick=function(){
-
-resultContainer.classList.add("hidden");
-
-document.getElementById("name1").value="";
-
-document.getElementById("name2").value="";
-
 }
 function createExplosion(){
 
