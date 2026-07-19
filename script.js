@@ -181,10 +181,10 @@ resultMessage.innerHTML=
     ["hari vardhan","sumithraa"],
     ["ridhi","sumithraa"],
     ["ridhi","sumithra"],
-    ["shaik","janhavi"],
+    ["shaik","janhvi"],
     ["ram","sita"],
     ["rama","sita"],
-    ["romeo","juliet"]
+    ["romeo","juliet"],
 ];
 
 for (let pair of secretCouples){
@@ -209,7 +209,9 @@ for (let pair of secretCouples){
     const myNames = [
         "harivardhan",
         "hari",
-        "hari vardhan"
+        "hari vardhan",
+        "sumithraa",
+        "sumithra"
     ];
 
     // If either person entered your name
